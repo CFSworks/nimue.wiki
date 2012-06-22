@@ -1,0 +1,19 @@
+{|
+! Model
+! Firmware
+! Linux version
+! Working exploit version
+! Comments
+|-
+|KDL-**XBR9
+|aa0195fn
+|2.6.11
+|nimue-0.1
+|exploit developed on this TV
+|-
+|KDL-52W5150
+|aa0194pn
+|2.6.11
+|nimue-0.1
+|
+|}
