@@ -17,7 +17,7 @@
 |nimue-0.1
 |-
 |KDL-32V5500
-|1.750EU
+|1.750EA
 |?
 |
 |Using the built in ethernet it does not work. Port 12345 is not open. Results from nmap are:
