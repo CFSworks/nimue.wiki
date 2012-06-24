@@ -15,5 +15,21 @@
 |aa0194pn
 |2.6.11
 |nimue-0.1
+|-
+|KDL-32V5500
+|1.750EU
+|?
 |
+|Using the built in ethernet it does not work. Port 12345 is not open. Results from nmap are:
+jkidd@acer:~$ sudo nmap -p 1-65535 192.168.1.206
+
+Starting Nmap 5.21 ( http://nmap.org ) at 2012-06-24 16:48 CEST
+Nmap scan report for 192.168.1.206
+Host is up (0.011s latency).
+Not shown: 65534 closed ports
+PORT      STATE SERVICE
+52323/tcp open  unknown
+MAC Address: 00:24:XX:XX:XX:XX (Sony)
+
+Nmap done: 1 IP address (1 host up) scanned in 429.61 seconds
 |}
