@@ -32,4 +32,11 @@ PORT      STATE SERVICE
 MAC Address: 00:24:XX:XX:XX:XX (Sony)
 
 Nmap done: 1 IP address (1 host up) scanned in 429.61 seconds
+|-
+|KDL-40Z5800
+|1.720SA
+|?
+|
+|Using the built in ethernet it does not work. Port 12345 is not open.
+|-
 |}
