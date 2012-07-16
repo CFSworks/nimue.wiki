@@ -28,4 +28,10 @@
 |
 |Using the built in ethernet it does not work. Port 12345 is not open.
 |-
+|KDL-52Z5150
+|aa0194pn
+|2.6.11
+|nimue-0.1
+|Worked with no issues.
+|-
 |}
