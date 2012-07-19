@@ -34,4 +34,10 @@
 |nimue-0.1
 |Worked with no issues.
 |-
+|KDL-52Z5150
+|aa0206pf
+|?
+|nimue-0.1
+|Forced firmware update by Sony to this version. Lost root, port 12345 now closed.
+|-
 |}
