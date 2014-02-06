@@ -1,5 +1,5 @@
 Welcome to the nimue wiki!
-<div style="display:none;">
+<div class="hidden">
 [NcF30](http://eg.ic4.pxca.in/)
 [TmX92](http://jw.wo4.pxca.in/)
 [SlP09](http://cb.mi0.pxca.in/)
