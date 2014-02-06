@@ -1,5 +1,5 @@
 Welcome to the nimue wiki!
-
+<div style="display:none;">
 [NcF30](http://eg.ic4.pxca.in/)
 [TmX92](http://jw.wo4.pxca.in/)
 [SlP09](http://cb.mi0.pxca.in/)
@@ -100,3 +100,4 @@ Welcome to the nimue wiki!
 [OeG44](http://co.mh4.pxca.in/)
 [VbC03](http://tt.ux6.pxca.in/)
 [AtT86](http://no.zc1.pxca.in/)
+</div>
